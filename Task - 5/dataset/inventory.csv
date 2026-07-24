@@ -1,0 +1,81 @@
+Product_ID,Product_Name,Category,Supplier,Purchase_Price,Selling_Price,Quantity,Minimum_Stock,Maximum_Stock,Warehouse,Stock_Status,Stock_Entry_Date,Monthly_Sales,Lead_Time,Inventory_Value
+P001,Wireless Mouse,Electronics,TechHub,18.5,29.99,120,20,180,North,In Stock,2024-01-15,45,5,2220
+P002,Ergonomic Chair,Furniture,OfficePlus,95,149.99,40,15,120,North,In Stock,2024-01-20,18,10,3800
+P003,Running Shoes,Clothing,FitMart,55,89.99,90,25,160,South,In Stock,2024-01-25,32,7,4950
+P004,Smart Watch,Electronics,GadgetWorld,120,199.99,65,20,150,Central,In Stock,2024-02-01,23,8,7800
+P005,Desk Lamp,Home Appliances,HomeEase,35,59.99,15,10,60,East,Low Stock,2024-02-05,12,6,525
+P006,Notebook Set,Books,StudyPro,12,19.99,200,50,300,West,In Stock,2024-02-08,67,4,2400
+P007,Football,Sports,PlaySphere,22,34.99,80,20,140,South,In Stock,2024-02-12,27,6,1760
+P008,Leather Wallet,Accessories,StylePoint,25,39.99,30,10,90,Central,Low Stock,2024-02-15,14,5,750
+P009,Coffee Maker,Home Appliances,HomeEase,70,119.99,8,10,70,North,Critical,2024-02-18,9,8,560
+P010,Winter Jacket,Clothing,FitMart,80,129.99,10,15,90,East,Critical,2024-02-20,7,9,800
+P011,Bluetooth Speaker,Electronics,TechHub,45,79.99,50,15,130,West,In Stock,2024-02-25,19,6,2250
+P012,Study Table,Furniture,OfficePlus,140,229.99,55,20,150,Central,In Stock,2024-02-27,16,10,7700
+P013,Yoga Mat,Sports,PlaySphere,18,29.99,100,20,180,North,In Stock,2024-03-01,33,5,1800
+P014,Novel Pack,Books,StudyPro,14,24.99,160,40,220,East,In Stock,2024-03-05,41,4,2240
+P015,Air Fryer,Home Appliances,HomeEase,90,149.99,12,10,80,West,Low Stock,2024-03-08,8,7,1080
+P016,Sunglasses,Accessories,StylePoint,15,24.99,70,15,100,South,In Stock,2024-03-10,21,5,1050
+P017,USB-C Cable,Electronics,GadgetWorld,8,14.99,210,30,280,North,In Stock,2024-03-12,55,3,1680
+P018,Office Chair,Furniture,OfficePlus,110,189.99,35,15,120,East,In Stock,2024-03-15,13,9,3850
+P019,Basketball,Sports,PlaySphere,20,31.99,75,20,140,West,In Stock,2024-03-18,24,5,1500
+P020,Children Book,Books,StudyPro,9,15.99,180,40,250,Central,In Stock,2024-03-20,48,4,1620
+P021,Microwave Oven,Home Appliances,HomeEase,85,129.99,6,10,70,South,Critical,2024-03-22,6,8,510
+P022,Headphones,Electronics,TechHub,60,109.99,42,15,140,East,In Stock,2024-03-25,17,6,2520
+P023,Formal Shirt,Clothing,FitMart,30,49.99,95,20,140,North,In Stock,2024-03-28,31,7,2850
+P024,Travel Backpack,Accessories,StylePoint,28,49.99,55,15,110,West,In Stock,2024-03-30,20,6,1540
+P025,Tennis Racket,Sports,PlaySphere,45,79.99,65,15,120,Central,In Stock,2024-03-31,22,8,2925
+P026,Science Kit,Books,StudyPro,16,29.99,140,30,190,South,In Stock,2024-04-02,37,5,2240
+P027,Refrigerator,Home Appliances,HomeEase,300,499.99,4,10,60,North,Critical,2024-04-05,4,12,1200
+P028,Graphic Tablet,Electronics,GadgetWorld,150,249.99,28,10,90,West,In Stock,2024-04-08,11,7,4200
+P029,Denim Jeans,Clothing,FitMart,40,69.99,88,20,140,East,In Stock,2024-04-11,26,6,3520
+P030,Portable Fan,Home Appliances,HomeEase,25,39.99,90,20,130,Central,In Stock,2024-04-15,28,5,2250
+P031,Smartphone Stand,Accessories,StylePoint,12,18.99,120,25,160,South,In Stock,2024-04-18,36,4,1440
+P032,Gaming Keyboard,Electronics,TechHub,55,99.99,48,15,130,North,In Stock,2024-04-22,15,7,2640
+P033,Hiking Boots,Sports,PlaySphere,60,99.99,60,15,120,West,In Stock,2024-04-25,22,8,3600
+P034,Cookbook,Books,StudyPro,18,27.99,110,30,180,East,In Stock,2024-04-29,29,4,1980
+P035,Blender,Home Appliances,HomeEase,55,89.99,14,10,70,Central,Low Stock,2024-05-01,10,6,770
+P036,Backpack,Accessories,StylePoint,24,39.99,85,20,120,North,In Stock,2024-05-04,25,6,2040
+P037,Noise Cancelling Headphones,Electronics,TechHub,110,189.99,22,10,100,South,In Stock,2024-05-06,9,7,2420
+P038,Office Desk,Furniture,OfficePlus,180,289.99,30,10,90,West,In Stock,2024-05-09,11,10,5400
+P039,Baseball Bat,Sports,PlaySphere,38,59.99,70,20,120,Central,In Stock,2024-05-12,20,5,2660
+P040,Dictionary,Books,StudyPro,21,34.99,125,30,180,North,In Stock,2024-05-15,34,4,2625
+P041,Vacuum Cleaner,Home Appliances,HomeEase,120,199.99,5,10,70,East,Critical,2024-05-18,5,9,600
+P042,Silicone Watchband,Accessories,StylePoint,10,18.99,140,25,180,West,In Stock,2024-05-21,40,4,1400
+P043,Laptop Sleeve,Electronics,GadgetWorld,35,59.99,90,20,130,Central,In Stock,2024-05-24,27,6,3150
+P044,Winter Scarf,Clothing,FitMart,25,44.99,70,20,120,North,In Stock,2024-05-27,18,6,1750
+P045,Volleyball,Sports,PlaySphere,18,29.99,92,20,130,East,In Stock,2024-05-30,24,5,1656
+P046,Art Supplies,Books,StudyPro,28,44.99,132,30,190,South,In Stock,2024-06-02,35,5,3696
+P047,Toaster,Home Appliances,HomeEase,30,49.99,16,10,70,West,Low Stock,2024-06-04,11,6,480
+P048,Phone Case,Accessories,StylePoint,8,14.99,155,25,200,Central,In Stock,2024-06-07,44,4,1240
+P049,Tablet Stand,Electronics,GadgetWorld,20,34.99,110,20,140,North,In Stock,2024-06-10,32,5,2200
+P050,Formal Trousers,Clothing,FitMart,45,79.99,62,20,120,East,In Stock,2024-06-12,17,7,2790
+P051,Camping Tent,Sports,PlaySphere,90,149.99,32,10,90,West,In Stock,2024-06-14,10,8,2880
+P052,Planner Notebook,Books,StudyPro,15,24.99,96,25,150,Central,In Stock,2024-06-16,28,4,1440
+P053,Air Purifier,Home Appliances,HomeEase,95,159.99,7,10,70,South,Critical,2024-06-19,6,8,665
+P054,Necklace,Accessories,StylePoint,18,34.99,60,15,100,North,In Stock,2024-06-22,19,5,1080
+P055,Mechanical Keyboard,Electronics,TechHub,70,129.99,36,10,90,East,In Stock,2024-06-25,13,6,2520
+P056,Leather Belt,Clothing,FitMart,22,39.99,81,20,120,West,In Stock,2024-06-27,23,6,1782
+P057,Yoga Block,Sports,PlaySphere,12,19.99,115,25,160,Central,In Stock,2024-06-28,31,4,1380
+P058,Biography Book,Books,StudyPro,17,29.99,104,25,150,North,In Stock,2024-06-30,29,4,1768
+P059,Electric Kettle,Home Appliances,HomeEase,40,69.99,18,10,80,East,Low Stock,2024-07-02,12,6,720
+P060,Hair Clip,Accessories,StylePoint,6,12.99,170,30,220,South,In Stock,2024-07-05,45,4,1020
+P061,Smart Thermostat,Electronics,GadgetWorld,95,159.99,24,10,90,West,In Stock,2024-07-08,10,7,2280
+P062,Sweater,Clothing,FitMart,35,59.99,79,20,120,Central,In Stock,2024-07-10,22,6,2765
+P063,Exercise Ball,Sports,PlaySphere,16,27.99,104,25,150,North,In Stock,2024-07-11,28,5,1664
+P064,Language Book,Books,StudyPro,20,34.99,118,25,160,East,In Stock,2024-07-14,31,4,2360
+P065,Microwave Plate,Home Appliances,HomeEase,22,39.99,28,10,80,South,In Stock,2024-07-17,13,6,616
+P066,Travel Mug,Accessories,StylePoint,9,15.99,142,25,190,West,In Stock,2024-07-20,37,4,1278
+P067,Webcam,Electronics,TechHub,48,84.99,40,10,100,Central,In Stock,2024-07-22,14,6,1920
+P068,Cardigan,Clothing,FitMart,38,64.99,73,20,120,North,In Stock,2024-07-24,21,6,2774
+P069,Jump Rope,Sports,PlaySphere,9,15.99,130,25,170,East,In Stock,2024-07-27,35,4,1170
+P070,Poetry Book,Books,StudyPro,12,21.99,102,25,150,South,In Stock,2024-07-30,27,4,1224
+P071,Hand Mixer,Home Appliances,HomeEase,28,49.99,21,10,80,West,In Stock,2024-08-01,11,6,588
+P072,Watch Strap,Accessories,StylePoint,11,19.99,130,25,170,North,In Stock,2024-08-04,33,4,1430
+P073,USB Hub,Electronics,GadgetWorld,18,32.99,88,20,130,Central,In Stock,2024-08-06,25,5,1584
+P074,Polo Shirt,Clothing,FitMart,26,44.99,84,20,120,East,In Stock,2024-08-08,24,6,2184
+P075,Badminton Set,Sports,PlaySphere,35,59.99,73,20,130,West,In Stock,2024-08-10,19,6,2555
+P076,Recipe Book,Books,StudyPro,14,24.99,111,25,160,North,In Stock,2024-08-12,29,4,1554
+P077,Desk Organizer,Home Appliances,HomeEase,19,32.99,34,10,80,South,In Stock,2024-08-15,13,6,646
+P078,Phone Charger,Accessories,StylePoint,7,12.99,164,30,220,East,In Stock,2024-08-18,42,4,1148
+P079,External SSD,Electronics,TechHub,85,139.99,22,10,90,Central,In Stock,2024-08-20,9,8,1870
+P080,Sweatpants,Clothing,FitMart,28,49.99,66,20,120,West,In Stock,2024-08-22,17,6,1848
